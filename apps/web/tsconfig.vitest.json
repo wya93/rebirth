@@ -1,0 +1,17 @@
+{
+  "extends": "./tsconfig.app.json",
+  "include": [
+    "env.d.ts",
+    "src/**/*",
+    "src/**/*.vue",
+    "types/**/*.d.ts",
+    "src/**/__tests__/*"
+  ],
+  "exclude": [],
+  "compilerOptions": {
+    "declarationDir": "./node_modules/.tmp/types/vitest",
+    "lib": [],
+    "tsBuildInfoFile": "./node_modules/.tmp/tsconfig.vitest.tsbuildinfo",
+    "types": ["vitest/globals", "vitest/importMeta", "jsdom", "node"]
+  }
+}
