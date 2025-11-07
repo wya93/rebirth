@@ -1,0 +1,8 @@
+
+> day1@1.0.0 build C:\test\mpvue\apps\day1
+> webpack --config webpack.config.js
+
+asset [1m[32mbundle.js[39m[22m 1.31 KiB [1m[33m[compared for emit][39m[22m (name: main)
+asset [1m[32mindex.html[39m[22m 229 bytes [1m[32m[emitted][39m[22m
+[1m./src/main.js[39m[22m 134 bytes [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+webpack 5.102.1 compiled [1m[32msuccessfully[39m[22m in 255 ms

@@ -1,0 +1,239 @@
+
+> day1@1.0.0 dev C:\test\mpvue\apps\day1
+> webpack serve --config webpack.config.js --mode development
+
+<i> [webpack-dev-server] Project is running at:
+<i> [webpack-dev-server] Loopback: [36mhttp://localhost:3000/[39m, [36mhttp://[::1]:3000/[39m
+<i> [webpack-dev-server] On Your Network (IPv4): [36mhttp://192.168.31.104:3000/[39m
+<i> [webpack-dev-middleware] wait until bundle finished: /
+<i> [webpack-dev-server] Content not from webpack is served from '[36mC:\test\mpvue\apps\day1\public[39m' directory
+asset [1m[32mbundle.js[39m[22m 176 KiB [1m[32m[emitted][39m[22m (name: main)
+asset [1m[32mindex.html[39m[22m 394 bytes [1m[32m[emitted][39m[22m
+runtime modules 27.9 KiB 12 modules
+modules by path [1m../../node_modules/.pnpm/[39m[22m 109 KiB
+  modules by path [1m../../node_modules/.pnpm/webpack-dev-server@5.2.2_webpack-cli@6.0.1_webpack@5.10...(truncated)[39m[22m 84.8 KiB
+    modules by path [1m../../node_modules/.pnpm/webpack-dev-server@5.2.2_webpack-cli@6.0.1_webpack@5.10...(truncated)[39m[22m 53.3 KiB 4 modules
+    modules by path [1m../../node_modules/.pnpm/webpack-dev-server@5.2.2_webpack-cli@6.0.1_webpack@5.10...(truncated)[39m[22m 980 bytes 2 modules
+    [1m../../node_modules/.pnpm/webpack-dev-server@5.2.2_webpack-cli@6.0.1_webpack@5.10...(truncated)[39m[22m 2.19 KiB [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+    [1m../../node_modules/.pnpm/webpack-dev-server@5.2.2_webpack-cli@6.0.1_webpack@5.10...(truncated)[39m[22m 28.4 KiB [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+  modules by path [1m../../node_modules/.pnpm/webpack@5.102.1_webpack-cli@6.0.1/node_modules/we...(truncated)[39m[22m 5.17 KiB
+    [1m../../node_modules/.pnpm/webpack@5.102.1_webpack-cli@6.0.1/node_modules/webpack/...(truncated)[39m[22m 1.94 KiB [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+    [1m../../node_modules/.pnpm/webpack@5.102.1_webpack-cli@6.0.1/node_modules/webp...(truncated)[39m[22m 1.73 KiB [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+    [1m../../node_modules/.pnpm/webpack@5.102.1_webpack-cli@6.0.1/node_modules/webpack/...(truncated)[39m[22m 75 bytes [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+    [1m../../node_modules/.pnpm/webpack@5.102.1_webpack-cli@6.0.1/node_modules/webpack/...(truncated)[39m[22m 1.43 KiB [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+  [1m../../node_modules/.pnpm/events@3.3.0/node_modules/events/events.js[39m[22m 14.5 KiB [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+  [1m../../node_modules/.pnpm/ansi-html-community@0.0.8/node_modules/ansi-html-comm...(truncated)[39m[22m 4.16 KiB [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+[1m./src/main.js[39m[22m 1 bytes [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+webpack 5.102.1 compiled [1m[32msuccessfully[39m[22m in 725 ms
+assets by status 394 bytes [1m[32m[cached][39m[22m 1 asset
+assets by path [1m[32m*.js[39m[22m 177 KiB
+  asset [1m[32mbundle.js[39m[22m 176 KiB [1m[32m[emitted][39m[22m (name: main)
+  asset [1m[32mmain.aa750eef8b33f6042bd4.hot-update.js[39m[22m 1.2 KiB [1m[32m[emitted][39m[22m [1m[32m[immutable][39m[22m [1m[32m[hmr][39m[22m (name: main)
+asset [1m[32mmain.aa750eef8b33f6042bd4.hot-update.json[39m[22m 28 bytes [1m[32m[emitted][39m[22m [1m[32m[immutable][39m[22m [1m[32m[hmr][39m[22m
+Entrypoint [1mmain[39m[22m 177 KiB = [1m[32mbundle.js[39m[22m 176 KiB [1m[32mmain.aa750eef8b33f6042bd4.hot-update.js[39m[22m 1.2 KiB
+cached modules 109 KiB [1m[32m[cached][39m[22m 14 modules
+runtime modules 27.9 KiB 12 modules
+[1m./src/main.js[39m[22m 193 bytes [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+webpack 5.102.1 compiled [1m[32msuccessfully[39m[22m in 44 ms
+<i> [webpack-dev-middleware] wait until bundle finished: /
+assets by status 176 KiB [1m[32m[cached][39m[22m 2 assets
+cached modules 109 KiB (javascript) 27.9 KiB (runtime) [1m[32m[cached][39m[22m 26 modules
+[1m./src/main.js[39m[22m 193 bytes [1m[33m[built][39m[22m
+webpack 5.102.1 compiled [1m[32msuccessfully[39m[22m in 17 ms
+assets by status 176 KiB [1m[32m[cached][39m[22m 2 assets
+cached modules 109 KiB (javascript) 27.9 KiB (runtime) [1m[32m[cached][39m[22m 26 modules
+[1m./src/main.js[39m[22m 193 bytes [1m[33m[built][39m[22m
+webpack 5.102.1 compiled [1m[32msuccessfully[39m[22m in 24 ms
+assets by status 176 KiB [1m[32m[cached][39m[22m 2 assets
+cached modules 109 KiB (javascript) 27.9 KiB (runtime) [1m[32m[cached][39m[22m 26 modules
+[1m./src/main.js[39m[22m 193 bytes [1m[33m[built][39m[22m
+webpack 5.102.1 compiled [1m[32msuccessfully[39m[22m in 16 ms
+assets by status 176 KiB [1m[32m[cached][39m[22m 2 assets
+cached modules 109 KiB (javascript) 27.9 KiB (runtime) [1m[32m[cached][39m[22m 26 modules
+[1m./src/main.js[39m[22m 193 bytes [1m[33m[built][39m[22m
+webpack 5.102.1 compiled [1m[32msuccessfully[39m[22m in 20 ms
+assets by status 394 bytes [1m[32m[cached][39m[22m 1 asset
+assets by path [1m[32m*.js[39m[22m 177 KiB
+  asset [1m[32mbundle.js[39m[22m 176 KiB [1m[32m[emitted][39m[22m (name: main)
+  asset [1m[32mmain.3ccb576a44b3da0b911e.hot-update.js[39m[22m 1.22 KiB [1m[32m[emitted][39m[22m [1m[32m[immutable][39m[22m [1m[32m[hmr][39m[22m (name: main)
+asset [1m[32mmain.3ccb576a44b3da0b911e.hot-update.json[39m[22m 28 bytes [1m[32m[emitted][39m[22m [1m[32m[immutable][39m[22m [1m[32m[hmr][39m[22m
+Entrypoint [1mmain[39m[22m 177 KiB = [1m[32mbundle.js[39m[22m 176 KiB [1m[32mmain.3ccb576a44b3da0b911e.hot-update.js[39m[22m 1.22 KiB
+cached modules 109 KiB [1m[32m[cached][39m[22m 14 modules
+runtime modules 27.9 KiB 12 modules
+[1m./src/main.js[39m[22m 212 bytes [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+webpack 5.102.1 compiled [1m[32msuccessfully[39m[22m in 19 ms
+assets by status 176 KiB [1m[32m[cached][39m[22m 2 assets
+cached modules 109 KiB (javascript) 27.9 KiB (runtime) [1m[32m[cached][39m[22m 26 modules
+[1m./src/main.js[39m[22m 212 bytes [1m[33m[built][39m[22m
+webpack 5.102.1 compiled [1m[32msuccessfully[39m[22m in 42 ms
+assets by status 394 bytes [1m[32m[cached][39m[22m 1 asset
+assets by path [1m[32m*.js[39m[22m 178 KiB
+  asset [1m[32mbundle.js[39m[22m 176 KiB [1m[32m[emitted][39m[22m (name: main)
+  asset [1m[32mmain.6bc2d921b6f7e148f468.hot-update.js[39m[22m 1.44 KiB [1m[32m[emitted][39m[22m [1m[32m[immutable][39m[22m [1m[32m[hmr][39m[22m (name: main)
+asset [1m[32mmain.6bc2d921b6f7e148f468.hot-update.json[39m[22m 28 bytes [1m[32m[emitted][39m[22m [1m[32m[immutable][39m[22m [1m[32m[hmr][39m[22m
+Entrypoint [1mmain[39m[22m 178 KiB = [1m[32mbundle.js[39m[22m 176 KiB [1m[32mmain.6bc2d921b6f7e148f468.hot-update.js[39m[22m 1.44 KiB
+cached modules 109 KiB [1m[32m[cached][39m[22m 14 modules
+runtime modules 27.9 KiB 12 modules
+[1m./src/main.js[39m[22m 217 bytes [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m [1m[31m[1 error][39m[22m
+
+[1m[31mERROR[39m[22m in [1m./src/main.js[39m[22m [1m[32m3:1[39m[22m
+[1mModule parse [1m[31mfailed[39m[22m[1m: [1m[31mUnexpected[39m[22m[1m token (3:1)
+You may need an appropriate loader to handle this file type, currently no loaders are configured to process this file. See https://webpack.js.org/concepts#loaders
+| const doms = document.getElementById('list').getElementsByTagName('li')
+| console.log(doms)
+> [...doms].forEach(element => {
+|   element.addEvevtsListener('click', () => {
+|     console.log(element.innerText)[39m[22m
+
+webpack 5.102.1 compiled with [1m[31m1 error[39m[22m in 26 ms
+assets by status 177 KiB [1m[32m[cached][39m[22m 2 assets
+cached modules 109 KiB (javascript) 27.9 KiB (runtime) [1m[32m[cached][39m[22m 26 modules
+[1m./src/main.js[39m[22m 217 bytes [1m[33m[built][39m[22m [1m[31m[1 error][39m[22m
+
+[1m[31mERROR[39m[22m in [1m./src/main.js[39m[22m [1m[32m3:1[39m[22m
+[1mModule parse [1m[31mfailed[39m[22m[1m: [1m[31mUnexpected[39m[22m[1m token (3:1)
+You may need an appropriate loader to handle this file type, currently no loaders are configured to process this file. See https://webpack.js.org/concepts#loaders
+| const doms = document.getElementById('list').getElementsByTagName('li')
+| console.log(doms)
+> [...doms].forEach(element => {
+|   element.addEvevtsListener('click', () => {
+|     console.log(element.innerText)[39m[22m
+
+webpack 5.102.1 compiled with [1m[31m1 error[39m[22m in 13 ms
+assets by status 394 bytes [1m[32m[cached][39m[22m 1 asset
+assets by path [1m[32m*.js[39m[22m 178 KiB
+  asset [1m[32mbundle.js[39m[22m 176 KiB [1m[32m[emitted][39m[22m (name: main)
+  asset [1m[32mmain.178a2529b7643fb6a3aa.hot-update.js[39m[22m 1.44 KiB [1m[32m[emitted][39m[22m [1m[32m[immutable][39m[22m [1m[32m[hmr][39m[22m (name: main)
+asset [1m[32mmain.178a2529b7643fb6a3aa.hot-update.json[39m[22m 28 bytes [1m[32m[emitted][39m[22m [1m[32m[immutable][39m[22m [1m[32m[hmr][39m[22m
+Entrypoint [1mmain[39m[22m 178 KiB = [1m[32mbundle.js[39m[22m 176 KiB [1m[32mmain.178a2529b7643fb6a3aa.hot-update.js[39m[22m 1.44 KiB
+cached modules 109 KiB [1m[32m[cached][39m[22m 14 modules
+runtime modules 27.9 KiB 12 modules
+[1m./src/main.js[39m[22m 249 bytes [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m [1m[31m[1 error][39m[22m
+
+[1m[31mERROR[39m[22m in [1m./src/main.js[39m[22m [1m[32m3:17[39m[22m
+[1mModule parse [1m[31mfailed[39m[22m[1m: [1m[31mUnexpected[39m[22m[1m token (3:17)
+You may need an appropriate loader to handle this file type, currently no loaders are configured to process this file. See https://webpack.js.org/concepts#loaders
+| const doms = document.getElementById('list').getElementsByTagName('li')
+| console.log(doms)
+> for (let element v of domes) {
+| element.addEvevtsListener('click', () => {
+|     console.log(element.innerText)[39m[22m
+
+webpack 5.102.1 compiled with [1m[31m1 error[39m[22m in 18 ms
+assets by status 394 bytes [1m[32m[cached][39m[22m 1 asset
+assets by path [1m[32m*.js[39m[22m 177 KiB
+  asset [1m[32mbundle.js[39m[22m 176 KiB [1m[32m[emitted][39m[22m (name: main)
+  asset [1m[32mmain.59dd0af066b746534fd8.hot-update.js[39m[22m 1.22 KiB [1m[32m[emitted][39m[22m [1m[32m[immutable][39m[22m [1m[32m[hmr][39m[22m (name: main)
+asset [1m[32mmain.59dd0af066b746534fd8.hot-update.json[39m[22m 28 bytes [1m[32m[emitted][39m[22m [1m[32m[immutable][39m[22m [1m[32m[hmr][39m[22m
+Entrypoint [1mmain[39m[22m 177 KiB = [1m[32mbundle.js[39m[22m 176 KiB [1m[32mmain.59dd0af066b746534fd8.hot-update.js[39m[22m 1.22 KiB
+cached modules 109 KiB [1m[32m[cached][39m[22m 14 modules
+runtime modules 27.9 KiB 12 modules
+[1m./src/main.js[39m[22m 213 bytes [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+webpack 5.102.1 compiled [1m[32msuccessfully[39m[22m in 17 ms
+assets by status 177 KiB [1m[32m[cached][39m[22m 2 assets
+cached modules 109 KiB (javascript) 27.9 KiB (runtime) [1m[32m[cached][39m[22m 26 modules
+[1m./src/main.js[39m[22m 213 bytes [1m[33m[built][39m[22m
+webpack 5.102.1 compiled [1m[32msuccessfully[39m[22m in 43 ms
+assets by status 394 bytes [1m[32m[cached][39m[22m 1 asset
+assets by path [1m[32m*.js[39m[22m 177 KiB
+  asset [1m[32mbundle.js[39m[22m 176 KiB [1m[32m[emitted][39m[22m (name: main)
+  asset [1m[32mmain.9cd457a6da1d48ff88f2.hot-update.js[39m[22m 1.2 KiB [1m[32m[emitted][39m[22m [1m[32m[immutable][39m[22m [1m[32m[hmr][39m[22m (name: main)
+asset [1m[32mmain.9cd457a6da1d48ff88f2.hot-update.json[39m[22m 28 bytes [1m[32m[emitted][39m[22m [1m[32m[immutable][39m[22m [1m[32m[hmr][39m[22m
+Entrypoint [1mmain[39m[22m 177 KiB = [1m[32mbundle.js[39m[22m 176 KiB [1m[32mmain.9cd457a6da1d48ff88f2.hot-update.js[39m[22m 1.2 KiB
+cached modules 109 KiB [1m[32m[cached][39m[22m 14 modules
+runtime modules 27.9 KiB 12 modules
+[1m./src/main.js[39m[22m 193 bytes [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+webpack 5.102.1 compiled [1m[32msuccessfully[39m[22m in 26 ms
+assets by status 394 bytes [1m[32m[cached][39m[22m 1 asset
+assets by path [1m[32m*.js[39m[22m 177 KiB
+  asset [1m[32mbundle.js[39m[22m 176 KiB [1m[32m[emitted][39m[22m (name: main)
+  asset [1m[32mmain.7546b3aee1c4fd9e8656.hot-update.js[39m[22m 1.2 KiB [1m[32m[emitted][39m[22m [1m[32m[immutable][39m[22m [1m[32m[hmr][39m[22m (name: main)
+asset [1m[32mmain.7546b3aee1c4fd9e8656.hot-update.json[39m[22m 28 bytes [1m[32m[emitted][39m[22m [1m[32m[immutable][39m[22m [1m[32m[hmr][39m[22m
+Entrypoint [1mmain[39m[22m 177 KiB = [1m[32mbundle.js[39m[22m 176 KiB [1m[32mmain.7546b3aee1c4fd9e8656.hot-update.js[39m[22m 1.2 KiB
+cached modules 109 KiB [1m[32m[cached][39m[22m 14 modules
+runtime modules 27.9 KiB 12 modules
+[1m./src/main.js[39m[22m 193 bytes [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+webpack 5.102.1 compiled [1m[32msuccessfully[39m[22m in 24 ms
+<i> [webpack-dev-middleware] wait until bundle finished: /.well-known/appspecific/com.chrome.devtools.json
+<i> [webpack-dev-middleware] wait until bundle finished: /bundle.js
+assets by status 176 KiB [1m[32m[cached][39m[22m 2 assets
+cached modules 109 KiB (javascript) 27.9 KiB (runtime) [1m[32m[cached][39m[22m 26 modules
+[1m./src/main.js[39m[22m 193 bytes [1m[33m[built][39m[22m
+webpack 5.102.1 compiled [1m[32msuccessfully[39m[22m in 14 ms
+assets by status 394 bytes [1m[32m[cached][39m[22m 1 asset
+assets by path [1m[32m*.js[39m[22m 177 KiB
+  asset [1m[32mbundle.js[39m[22m 176 KiB [1m[32m[emitted][39m[22m (name: main)
+  asset [1m[32mmain.878b8b3668677dc9e8f3.hot-update.js[39m[22m 1.2 KiB [1m[32m[emitted][39m[22m [1m[32m[immutable][39m[22m [1m[32m[hmr][39m[22m (name: main)
+asset [1m[32mmain.878b8b3668677dc9e8f3.hot-update.json[39m[22m 28 bytes [1m[32m[emitted][39m[22m [1m[32m[immutable][39m[22m [1m[32m[hmr][39m[22m
+Entrypoint [1mmain[39m[22m 177 KiB = [1m[32mbundle.js[39m[22m 176 KiB [1m[32mmain.878b8b3668677dc9e8f3.hot-update.js[39m[22m 1.2 KiB
+cached modules 109 KiB [1m[32m[cached][39m[22m 14 modules
+runtime modules 27.9 KiB 12 modules
+[1m./src/main.js[39m[22m 192 bytes [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+webpack 5.102.1 compiled [1m[32msuccessfully[39m[22m in 23 ms
+assets by status 176 KiB [1m[32m[cached][39m[22m 2 assets
+cached modules 109 KiB (javascript) 27.9 KiB (runtime) [1m[32m[cached][39m[22m 26 modules
+[1m./src/main.js[39m[22m 192 bytes [1m[33m[built][39m[22m
+webpack 5.102.1 compiled [1m[32msuccessfully[39m[22m in 19 ms
+assets by status 176 KiB [1m[32m[cached][39m[22m 2 assets
+cached modules 109 KiB (javascript) 27.9 KiB (runtime) [1m[32m[cached][39m[22m 26 modules
+[1m./src/main.js[39m[22m 192 bytes [1m[33m[built][39m[22m
+webpack 5.102.1 compiled [1m[32msuccessfully[39m[22m in 40 ms
+assets by status 394 bytes [1m[32m[cached][39m[22m 1 asset
+assets by path [1m[32m*.js[39m[22m 177 KiB
+  asset [1m[32mbundle.js[39m[22m 176 KiB [1m[32m[emitted][39m[22m (name: main)
+  asset [1m[32mmain.579bc5a3d8a955317915.hot-update.js[39m[22m 1.28 KiB [1m[32m[emitted][39m[22m [1m[32m[immutable][39m[22m [1m[32m[hmr][39m[22m (name: main)
+asset [1m[32mmain.579bc5a3d8a955317915.hot-update.json[39m[22m 28 bytes [1m[32m[emitted][39m[22m [1m[32m[immutable][39m[22m [1m[32m[hmr][39m[22m
+Entrypoint [1mmain[39m[22m 177 KiB = [1m[32mbundle.js[39m[22m 176 KiB [1m[32mmain.579bc5a3d8a955317915.hot-update.js[39m[22m 1.28 KiB
+cached modules 109 KiB [1m[32m[cached][39m[22m 14 modules
+runtime modules 27.9 KiB 12 modules
+[1m./src/main.js[39m[22m 302 bytes [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m [1m[31m[1 error][39m[22m
+
+[1m[31mERROR[39m[22m in [1m./src/main.js[39m[22m [1m[32m10:0[39m[22m
+[1mModule parse [1m[31mfailed[39m[22m[1m: [1m[31mUnexpected[39m[22m[1m token (10:0)
+You may need an appropriate loader to handle this file type, currently no loaders are configured to process this file. See https://webpack.js.org/concepts#loaders
+|     console.log(element.innerText)
+|   })
+> }[39m[22m
+
+webpack 5.102.1 compiled with [1m[31m1 error[39m[22m in 20 ms
+assets by status 394 bytes [1m[32m[cached][39m[22m 1 asset
+assets by path [1m[32m*.js[39m[22m 177 KiB
+  asset [1m[32mbundle.js[39m[22m 176 KiB [1m[32m[emitted][39m[22m (name: main)
+  asset [1m[32mmain.8008ea8571c128bcd69b.hot-update.js[39m[22m 1.3 KiB [1m[32m[emitted][39m[22m [1m[32m[immutable][39m[22m [1m[32m[hmr][39m[22m (name: main)
+asset [1m[32mmain.8008ea8571c128bcd69b.hot-update.json[39m[22m 28 bytes [1m[32m[emitted][39m[22m [1m[32m[immutable][39m[22m [1m[32m[hmr][39m[22m
+Entrypoint [1mmain[39m[22m 177 KiB = [1m[32mbundle.js[39m[22m 176 KiB [1m[32mmain.8008ea8571c128bcd69b.hot-update.js[39m[22m 1.3 KiB
+cached modules 109 KiB [1m[32m[cached][39m[22m 14 modules
+runtime modules 27.9 KiB 12 modules
+[1m./src/main.js[39m[22m 284 bytes [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+webpack 5.102.1 compiled [1m[32msuccessfully[39m[22m in 17 ms
+<i> [webpack-dev-middleware] wait until bundle finished: /
+assets by status 177 KiB [1m[32m[cached][39m[22m 2 assets
+cached modules 109 KiB (javascript) 27.9 KiB (runtime) [1m[32m[cached][39m[22m 26 modules
+[1m./src/main.js[39m[22m 284 bytes [1m[33m[built][39m[22m
+webpack 5.102.1 compiled [1m[32msuccessfully[39m[22m in 12 ms
+assets by status 394 bytes [1m[32m[cached][39m[22m 1 asset
+assets by path [1m[32m*.js[39m[22m 177 KiB
+  asset [1m[32mbundle.js[39m[22m 176 KiB [1m[32m[emitted][39m[22m (name: main)
+  asset [1m[32mmain.665bc07c4bc506474a9b.hot-update.js[39m[22m 1.3 KiB [1m[32m[emitted][39m[22m [1m[32m[immutable][39m[22m [1m[32m[hmr][39m[22m (name: main)
+asset [1m[32mmain.665bc07c4bc506474a9b.hot-update.json[39m[22m 28 bytes [1m[32m[emitted][39m[22m [1m[32m[immutable][39m[22m [1m[32m[hmr][39m[22m
+Entrypoint [1mmain[39m[22m 177 KiB = [1m[32mbundle.js[39m[22m 176 KiB [1m[32mmain.665bc07c4bc506474a9b.hot-update.js[39m[22m 1.3 KiB
+cached modules 109 KiB [1m[32m[cached][39m[22m 14 modules
+runtime modules 27.9 KiB 12 modules
+[1m./src/main.js[39m[22m 290 bytes [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+webpack 5.102.1 compiled [1m[32msuccessfully[39m[22m in 22 ms
+assets by status 394 bytes [1m[32m[cached][39m[22m 1 asset
+assets by path [1m[32m*.js[39m[22m 178 KiB
+  asset [1m[32mbundle.js[39m[22m 176 KiB [1m[32m[emitted][39m[22m (name: main)
+  asset [1m[32mmain.c895d8d06004b125325b.hot-update.js[39m[22m 1.31 KiB [1m[32m[emitted][39m[22m [1m[32m[immutable][39m[22m [1m[32m[hmr][39m[22m (name: main)
+asset [1m[32mmain.c895d8d06004b125325b.hot-update.json[39m[22m 28 bytes [1m[32m[emitted][39m[22m [1m[32m[immutable][39m[22m [1m[32m[hmr][39m[22m
+Entrypoint [1mmain[39m[22m 178 KiB = [1m[32mbundle.js[39m[22m 176 KiB [1m[32mmain.c895d8d06004b125325b.hot-update.js[39m[22m 1.31 KiB
+cached modules 109 KiB [1m[32m[cached][39m[22m 14 modules
+runtime modules 27.9 KiB 12 modules
+[1m./src/main.js[39m[22m 296 bytes [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+webpack 5.102.1 compiled [1m[32msuccessfully[39m[22m in 21 ms
+assets by status 394 bytes [1m[32m[cached][39m[22m 1 asset
+assets by path [1m[32m*.js[39m[22m 177 KiB
+  asset [1m[32mbundle.js[39m[22m 176 KiB [1m[32m[emitted][39m[22m (name: main)
+  asset [1m[32mmain.c29d98145aff3cd58357.hot-update.js[39m[22m 1.3 KiB [1m[32m[emitted][39m[22m [1m[32m[immutable][39m[22m [1m[32m[hmr][39m[22m (name: main)
+asset [1m[32mmain.c29d98145aff3cd58357.hot-update.json[39m[22m 28 bytes [1m[32m[emitted][39m[22m [1m[32m[immutable][39m[22m [1m[32m[hmr][39m[22m
+Entrypoint [1mmain[39m[22m 177 KiB = [1m[32mbundle.js[39m[22m 176 KiB [1m[32mmain.c29d98145aff3cd58357.hot-update.js[39m[22m 1.3 KiB
